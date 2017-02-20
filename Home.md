@@ -11,6 +11,6 @@ Such systems has several drawbacks. One of them is sensitiveness to order of rec
 ### Some technical details
 
 * [Fisher–Yates algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) is used to shuffle the data.
-* The tool is written in C++ and depends on libboost_program_options library.
+* The tool is written in C++ and doesn't depend on any standalone library. 
 * QtCreator IDE and qmake toolchain are currently used to build the project
 * License is Simplified BSD.
